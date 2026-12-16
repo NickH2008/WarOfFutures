@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div id="buttonContainer">
+        <button id="spawnSoldier"></button>
+        <button id="spawnRanger"></button>
+        <button id="spawnTank"></button>
+    </div>
+    <div id="gameContainer">
+        <div class="titleScreenTitle" id="titleScreenTitle">
+            <h1>WAR OF FUTURES</h1>
+        </div>
+        <div class="titleScreenP" id="titleScreenP">
+            <p id="playButton">Play</p>
+            <p id="instructionsButton">Instructions</p>
+            <p style="margin-top: 30vh;">Made by Nick Heinhuis 4S4B</p>
+        </div>
+        <canvas id="game" width=1920 height=1080></canvas>
+        <div id="instructionsBox">
+            <button class="closeButton">X</button>
+            <h2>Instructions</h2>
+            <p>1. Click on the button,<p>
+            <p>2. Spawn unit,</p>
+            <p>3. Fight enemy,</p>
+            <p>4. Destroy enemy base,</p>
+            <p>5. Get to the third Era,</p>
+            <p>6. Win game.</p>
+        </div>
+    </div>
+    <audio id="backgroundMusic" src="./assets/sound/theme.mp3" loop></audio>
+    <script src="constants.js"></script>
+    <script src="unit.js"></script>
+    <script src="enemy.js"></script>
+    <script src="player.js"></script>
+    <script src="game.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>
