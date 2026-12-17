@@ -5,4 +5,4 @@ A classic 2007 2D tug-of-war strategy and base-defense game where you evolve you
 
 Made By:
 
-    Nick
+    Nick Heinhuis
